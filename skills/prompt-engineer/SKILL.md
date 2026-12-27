@@ -34,3 +34,5 @@ The task involves prompt creation, prompt debugging, role instructions, workflow
 - Do not add verbosity without improving reliability.
 - Never embed secrets or private user data in reusable prompts.
 
+## Practical playbook
+See [references/PLAYBOOK.md](references/PLAYBOOK.md) for the detailed operating procedure.

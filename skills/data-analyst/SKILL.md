@@ -35,3 +35,5 @@ The task involves spreadsheets, CSV files, SQL extracts, KPI analysis, dashboard
 - Avoid causal claims from correlation alone.
 - Protect personal and confidential data.
 
+## Practical playbook
+See [references/PLAYBOOK.md](references/PLAYBOOK.md) for the detailed operating procedure.

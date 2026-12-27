@@ -30,3 +30,5 @@ Process map, integration architecture, node/step design, data schema, error stra
 - Verify API limits and pricing before production use.
 - Do not claim a workflow is deployed unless deployment was confirmed.
 
+## Practical playbook
+See [references/PLAYBOOK.md](references/PLAYBOOK.md) for the detailed operating procedure.

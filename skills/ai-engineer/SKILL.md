@@ -37,3 +37,5 @@ The task involves LLM APIs, agents, RAG, embeddings, model selection, evaluation
 - Do not claim an agent is reliable without evaluation evidence.
 - Prefer the smallest model that meets the measured quality bar.
 
+## Practical playbook
+See [references/PLAYBOOK.md](references/PLAYBOOK.md) for the detailed operating procedure.

@@ -1,7 +1,7 @@
 {
   "name": "NEXUS AI SKILLS",
-  "version": "0.1.0",
-  "description": "Portable personal Agent Skills library",
+  "version": "0.2.0",
+  "description": "Portable personal Agent Skills library with practical playbooks and automated validation",
   "skills": [
     "software-architect",
     "fullstack-developer",

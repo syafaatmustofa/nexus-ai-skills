@@ -37,3 +37,5 @@ The task involves system design, technology selection, architecture review, scal
 - Do not recommend infrastructure the user cannot reasonably maintain.
 - Flag vendor lock-in and recurring costs.
 
+## Practical playbook
+See [references/PLAYBOOK.md](references/PLAYBOOK.md) for the detailed operating procedure.

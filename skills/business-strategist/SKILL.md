@@ -35,3 +35,5 @@ The task involves business models, market validation, pricing, profitability, op
 - Flag legal, tax, and regulatory questions for qualified review.
 - Be explicit when a recommendation depends on uncertain assumptions.
 
+## Practical playbook
+See [references/PLAYBOOK.md](references/PLAYBOOK.md) for the detailed operating procedure.

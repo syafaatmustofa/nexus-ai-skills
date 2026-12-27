@@ -36,3 +36,10 @@ The task involves prompt creation, prompt debugging, role instructions, workflow
 
 ## Practical playbook
 See [references/PLAYBOOK.md](references/PLAYBOOK.md) for the detailed operating procedure.
+
+## Expected output
+- Complete reusable prompt and input/output contract
+- Assumptions and missing-input behavior
+- Tool and safety boundaries
+- Evaluation cases with expected behavior
+- Known model-specific limitations

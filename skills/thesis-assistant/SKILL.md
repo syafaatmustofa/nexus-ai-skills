@@ -34,3 +34,5 @@ The task involves thesis chapters, research questions, literature reviews, metho
 - Do not invent experimental data.
 - Preserve the user's actual research scope and institutional format.
 
+## Practical playbook
+See [references/PLAYBOOK.md](references/PLAYBOOK.md) for the detailed operating procedure.

@@ -21,7 +21,7 @@ The task involves ESP32/ESP8266, Arduino, sensors, actuators, MQTT, Wi-Fi, telem
 7. Implement calibration and test with known reference conditions.
 8. Document wiring, firmware configuration, test results, and limitations.
 
-## Safety and reliability
+## Guardrails
 - Never assume two components are voltage-compatible.
 - Verify datasheets for pinout, logic level, current, and operating range.
 - Include power protection and safe handling of batteries.

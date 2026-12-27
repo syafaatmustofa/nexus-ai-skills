@@ -30,3 +30,5 @@ User flows, page structure, component inventory, visual direction, interaction s
 - Check contrast, keyboard access, labels, focus states, and touch target usability.
 - Explain trade-offs when constraints limit accessibility or responsiveness.
 
+## Practical playbook
+See [references/PLAYBOOK.md](references/PLAYBOOK.md) for the detailed operating procedure.

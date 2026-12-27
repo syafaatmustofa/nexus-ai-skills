@@ -1,0 +1,18 @@
+{
+  "name": "NEXUS AI SKILLS",
+  "version": "0.1.0",
+  "description": "Portable personal Agent Skills library",
+  "skills": [
+    "software-architect",
+    "fullstack-developer",
+    "ai-engineer",
+    "data-analyst",
+    "iot-engineer",
+    "prompt-engineer",
+    "thesis-assistant",
+    "business-strategist",
+    "automation-engineer",
+    "ui-ux-designer"
+  ],
+  "format": "Agent Skills folder convention"
+}

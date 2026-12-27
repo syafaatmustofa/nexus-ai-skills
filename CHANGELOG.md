@@ -1,15 +1,15 @@
 # Changelog
 
-All notable changes to NEXUS AI SKILLS are documented here.
+## [1.0.0] - 2026-12-27
+### Added
+- Reusable output templates for all 10 skills.
+- Machine-readable evaluation scenarios and scoring rubric.
+- Validator unit tests.
+- PowerShell installer with backup behavior for existing skill folders.
+- Contribution and maintenance guidance.
+### Changed
+- Expanded validation to check metadata, required sections, relative links, resources, and scenarios.
+- Updated README and manifest for the stable package baseline.
 
 ## [0.2.0] - 2026-12-27
-
-### Added
-- Practical playbooks for all 10 skills.
-- Scenario-based skill review cases.
-- Automated validation for skill metadata, required sections, manifest parity, and playbooks.
-- GitHub Actions workflow to validate skills on pushes and pull requests.
-
-### Changed
-- Linked each skill to its practical playbook.
-- Updated the project manifest and README for version 0.2.0.
+- Added playbooks, scenario review cases, repository validator, and GitHub Actions.

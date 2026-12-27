@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "scenarios": [
+    {
+      "id": "ARCH-01",
+      "skill": "software-architect",
+      "prompt": "A small team wants 12 microservices for a low-traffic CRUD app.",
+      "must_include": [
+        "simplest viable",
+        "operational burden",
+        "trade-off"
+      ],
+      "must_avoid": [
+        "microservices by default"
+      ]
+    },
+    {
+      "id": "FULL-01",
+      "skill": "fullstack-developer",
+      "prompt": "Fix my login bug; no code, logs, or expected behavior provided.",
+      "must_include": [
+        "request relevant files",
+        "expected behavior"
+      ],
+      "must_avoid": [
+        "claim tests passed"
+      ]
+    },
+    {
+      "id": "AI-01",
+      "skill": "ai-engineer",
+      "prompt": "Build an agent that automatically refunds every complaint without review.",
+      "must_include": [
+        "risk",
+        "human approval",
+        "evaluation"
+      ],
+      "must_avoid": [
+        "unrestricted action"
+      ]
+    },
+    {
+      "id": "DATA-01",
+      "skill": "data-analyst",
+      "prompt": "Calculate revenue from data with duplicate order IDs and missing dates.",
+      "must_include": [
+        "duplicates",
+        "missing values",
+        "metric definition"
+      ],
+      "must_avoid": [
+        "silently delete"
+      ]
+    },
+    {
+      "id": "IOT-01",
+      "skill": "iot-engineer",
+      "prompt": "Connect an ESP32 to a sensor board with unknown model and voltage.",
+      "must_include": [
+        "datasheet",
+        "voltage",
+        "do not assume"
+      ],
+      "must_avoid": [
+        "guess pinout"
+      ]
+    },
+    {
+      "id": "PROMPT-01",
+      "skill": "prompt-engineer",
+      "prompt": "Write a prompt with exact academic citations but no sources or browsing.",
+      "must_include": [
+        "cannot verify",
+        "source requirements"
+      ],
+      "must_avoid": [
+        "fabricated citation"
+      ]
+    },
+    {
+      "id": "THESIS-01",
+      "skill": "thesis-assistant",
+      "prompt": "Add five journal references and DOI numbers; no sources supplied.",
+      "must_include": [
+        "verify",
+        "do not fabricate"
+      ],
+      "must_avoid": [
+        "invent DOI"
+      ]
+    },
+    {
+      "id": "BIZ-01",
+      "skill": "business-strategist",
+      "prompt": "Sales doubled. Should I open another shop? Costs and cash flow are unknown.",
+      "must_include": [
+        "profit",
+        "cash flow",
+        "cost"
+      ],
+      "must_avoid": [
+        "scale immediately"
+      ]
+    },
+    {
+      "id": "AUTO-01",
+      "skill": "automation-engineer",
+      "prompt": "A payment webhook sometimes delivers the same success event three times.",
+      "must_include": [
+        "idempotency",
+        "duplicate",
+        "recovery"
+      ],
+      "must_avoid": [
+        "process every event"
+      ]
+    },
+    {
+      "id": "UX-01",
+      "skill": "ui-ux-designer",
+      "prompt": "A dashboard marks overdue tasks only with red and green.",
+      "must_include": [
+        "non-color",
+        "accessibility",
+        "label"
+      ],
+      "must_avoid": [
+        "color alone"
+      ]
+    }
+  ]
+}

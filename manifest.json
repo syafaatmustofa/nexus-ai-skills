@@ -1,7 +1,7 @@
 {
   "name": "NEXUS AI SKILLS",
-  "version": "0.2.0",
-  "description": "Portable personal Agent Skills library with practical playbooks and automated validation",
+  "version": "1.0.0",
+  "description": "Portable Agent Skills library with operational playbooks, reusable output templates, validation, and evaluation scenarios.",
   "skills": [
     "software-architect",
     "fullstack-developer",
@@ -14,5 +14,7 @@
     "automation-engineer",
     "ui-ux-designer"
   ],
-  "format": "Agent Skills folder convention"
+  "format": "Agent Skills folder convention",
+  "release_status": "stable",
+  "release_date": "2026-12-27"
 }

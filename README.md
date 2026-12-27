@@ -1,21 +1,8 @@
 # NEXUS AI SKILLS
 
-Personal, portable library of task-specific Agent Skills.
+Portable personal library of 10 task-focused Agent Skills.
 
-**Current version: 0.2.0**
-
-## Goals
-- Keep skill source files in one maintainable library.
-- Use Git for history and review.
-- Sync a working copy with Google Drive.
-- Install supported skills into Codex and other Agent Skills-compatible environments.
-- Reuse the same skill instructions in ChatGPT where the account and client support Skills or where the content is provided as project/reference material.
-
-## Important compatibility note
-This repository uses the open Agent Skills folder convention (`SKILL.md` plus optional resources).
-A folder in Google Drive does not automatically install or activate a skill in ChatGPT.
-Codex can use skills placed in its configured skills directory. ChatGPT availability and installation depend on the Skills feature and account/workspace rollout. A normal ChatGPT conversation can read an uploaded `SKILL.md`, but that is not the same as installing it globally.
-This repository does not pretend that a `SKILL.md` folder is itself an OpenAI Plugin. Plugins/apps are a separate integration mechanism and require their own implementation and authorization.
+**Release: 1.0.0 — Stable package baseline**
 
 ## Included skills
 1. `software-architect`
@@ -29,29 +16,42 @@ This repository does not pretend that a `SKILL.md` folder is itself an OpenAI Pl
 9. `automation-engineer`
 10. `ui-ux-designer`
 
-## Practical playbooks
-Each of the 10 skills now includes a `references/PLAYBOOK.md` with an actionable operating procedure. Scenario-based review cases are in `tests/skill-scenarios.md`.
+## Included in each skill
+- `SKILL.md`: activation conditions, workflow, expected output, guardrails.
+- `references/PLAYBOOK.md`: operating procedure.
+- `assets/OUTPUT-TEMPLATE.md`: reusable deliverable template.
 
-## Validation and CI
-Run `python scripts/validate_skills.py` from the repository root. GitHub Actions runs this validator on pushes and pull requests targeting `main`.
+The repository also includes scenario-based evaluation, a scoring rubric, automated validation, unit tests, and a Windows installer.
 
-## Folder convention
-Each skill contains:
-- `SKILL.md`: activation description, workflow, guardrails, and output expectations.
-- `references/`: optional deeper reference material.
-- `scripts/`: optional helper scripts. Scripts are examples and must be reviewed before use.
-- `assets/`: optional templates and supporting assets.
+## Install on Windows
+Run PowerShell from the repository root:
 
-## Quick start
-1. Extract this ZIP.
-2. Keep the master copy in Google Drive, for example `My Drive/NEXUS-AI-SKILLS/`.
-3. Create a private GitHub repository and commit this folder.
-4. For Codex, copy or link individual skill folders into `$HOME/.agents/skills/` (Windows: `%USERPROFILE%\.agents\skills\`).
-5. Restart or refresh the agent session if a newly added skill is not detected.
-6. In ChatGPT, use the skill through the Skills feature if available; otherwise upload or attach the relevant `SKILL.md` to a conversation or add its instructions to a project.
+```powershell
+python scripts/validate_skills.py
+python -m unittest discover -s tests -p "test_*.py"
+.\scripts\install_skills.ps1
+```
+
+Install one skill only:
+
+```powershell
+.\scripts\install_skills.ps1 -Skill iot-engineer
+```
+
+Default destination: `%USERPROFILE%\.agents\skills`. Override with `-Destination "D:\AgentSkills"`. Existing skill folders are backed up before replacement.
+
+## ChatGPT compatibility
+This follows the Agent Skills folder convention. It is not an OpenAI Plugin, and storing it in Google Drive does not automatically activate it in ChatGPT. Use a Skills installation flow only if available in your account/client. Otherwise attach the relevant skill files to a chat or Project; this supplies context, not global installation.
+
+## Validation
+```bash
+python scripts/validate_skills.py
+python -m unittest discover -s tests -p "test_*.py"
+```
+GitHub Actions runs both checks on pushes and pull requests to `main`.
+
+## Evaluate actual model behavior
+Static checks verify repository consistency, not the intelligence or reliability of model responses. Run every case in `tests/scenarios.json` on the target model/platform and score it using `tests/evaluation-rubric.md`. Record model, date, skill version, response, and scores. Any critical safety or fabrication failure is an automatic fail.
 
 ## Maintenance
-- Edit the source in the repository, not multiple independent copies.
-- Validate frontmatter with `python scripts/validate_skills.py`.
-- Review every script before running it.
-- Never place API keys, passwords, personal data, or production credentials in this repository.
+See `CONTRIBUTING.md` and `CHANGELOG.md`. Keep GitHub as the source of truth and Google Drive as backup/sync, not a separately edited master. Never commit credentials or private customer data.

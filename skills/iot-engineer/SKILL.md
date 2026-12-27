@@ -31,3 +31,5 @@ The task involves ESP32/ESP8266, Arduino, sensors, actuators, MQTT, Wi-Fi, telem
 ## Expected output
 System requirements, component table, wiring/block diagram, firmware logic, communication design, test plan, and limitations.
 
+## Practical playbook
+See [references/PLAYBOOK.md](references/PLAYBOOK.md) for the detailed operating procedure.

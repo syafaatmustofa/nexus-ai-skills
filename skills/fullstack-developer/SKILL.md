@@ -37,3 +37,9 @@ Building or modifying frontend, backend, API, database, authentication, or deplo
 
 ## Practical playbook
 See [references/PLAYBOOK.md](references/PLAYBOOK.md) for the detailed operating procedure.
+
+## Expected output
+- Implementation summary and changed files
+- Tests and commands actually run, with results
+- Security, migration, and rollback notes
+- Remaining risks and unverified assumptions

@@ -2,6 +2,8 @@
 
 Personal, portable library of task-specific Agent Skills.
 
+**Current version: 0.2.0**
+
 ## Goals
 - Keep skill source files in one maintainable library.
 - Use Git for history and review.
@@ -26,6 +28,12 @@ This repository does not pretend that a `SKILL.md` folder is itself an OpenAI Pl
 8. `business-strategist`
 9. `automation-engineer`
 10. `ui-ux-designer`
+
+## Practical playbooks
+Each of the 10 skills now includes a `references/PLAYBOOK.md` with an actionable operating procedure. Scenario-based review cases are in `tests/skill-scenarios.md`.
+
+## Validation and CI
+Run `python scripts/validate_skills.py` from the repository root. GitHub Actions runs this validator on pushes and pull requests targeting `main`.
 
 ## Folder convention
 Each skill contains:

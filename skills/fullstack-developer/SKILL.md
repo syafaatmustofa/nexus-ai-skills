@@ -35,3 +35,5 @@ Building or modifying frontend, backend, API, database, authentication, or deplo
 - Preserve existing conventions unless there is a clear reason to change them.
 - Ask before introducing paid services or major dependencies.
 
+## Practical playbook
+See [references/PLAYBOOK.md](references/PLAYBOOK.md) for the detailed operating procedure.
